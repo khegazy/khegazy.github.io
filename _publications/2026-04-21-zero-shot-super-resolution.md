@@ -9,8 +9,8 @@ excerpt: "Machine-learned operators cannot actually do zero-shot super-resolutio
 date: 2026-04-21
 venue: "<i>ICLR</i> 2026"
 journal: "ICLR 2026"
-authors: "M. Sakarvadia, K. Hegazy, et al."
-citation: "M. Sakarvadia, K. Hegazy, et al. (2026). &quot;The False Promise of Zero-Shot Super-Resolution in Machine-Learned Operators.&quot; <i>ICLR</i>."
+authors: "M. Sakarvadia, K. Hegazy, A. Totounferoush, K. Chard, Y. Yang, I. Foster, M. W. Mahoney"
+citation: "M. Sakarvadia, K. Hegazy, A. Totounferoush, K. Chard, Y. Yang, I. Foster, M. W. Mahoney (2026). &quot;The False Promise of Zero-Shot Super-Resolution in Machine-Learned Operators.&quot; <i>ICLR</i>."
 paperurl: "https://openreview.net/forum?id=hkF7ZM7fEp&referrer=%5Bthe%20profile%20of%20Kareem%20Hegazy%5D(%2Fprofile%3Fid%3D~Kareem_Hegazy1)"
 arxivurl: "https://arxiv.org/abs/2510.06646"
 codeurl: ""
