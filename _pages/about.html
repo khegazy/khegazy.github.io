@@ -352,10 +352,11 @@ redirect_from:
   </a>
 </p>
 
-<h1 id="blog">Selected Blogs</h1>
-
+{% comment %} Blog section is hidden until at least one post has `featured: true`. {% endcomment %}
 {% assign featured_posts = site.posts | where: "featured", true %}
 {% if featured_posts.size > 0 %}
+<h1 id="blog">Selected Blogs</h1>
+
   {% for post in featured_posts %}
 <div class="pub-card">
   {% if post.thumbnail %}
@@ -371,8 +372,6 @@ redirect_from:
 </div>
 <hr class="pub-sep"/>
   {% endfor %}
-{% else %}
-<p class="empty-state">Blog posts coming soon.</p>
 {% endif %}
 
 <h1 id="cv">Resume</h1>

@@ -6,8 +6,9 @@ main:
   - title: "Publications"
     url: /#publications
 
-  - title: "Blog"
-    url: /year-archive/
+  # Blog hidden until there are posts; uncomment to restore.
+  # - title: "Blog"
+  #   url: /year-archive/
 
   - title: "Resume"
     url: /files/Resume.pdf
