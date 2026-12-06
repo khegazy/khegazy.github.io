@@ -308,7 +308,7 @@ redirect_from:
 {% endcomment %}
 {% assign all_featured = site.publications | where: "featured", true %}
 {% assign ordered_pubs = all_featured | where_exp: "pub", "pub.order" | sort: "order" %}
-{% assign main_pubs = all_featured | where_exp: "pub", "pub.order == nil and pub.pin_to_end != true" | sort: "date" | reverse %}
+{% assign main_pubs = all_featured | where_exp: "pub", "pub.order == nil" | where_exp: "pub", "pub.pin_to_end != true" | sort: "date" | reverse %}
 {% assign pinned_pubs = all_featured | where: "pin_to_end", true | sort: "date" %}
 {% assign featured_pubs = ordered_pubs | concat: main_pubs | concat: pinned_pubs %}
 {% if featured_pubs.size > 0 %}
