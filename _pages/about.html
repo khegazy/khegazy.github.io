@@ -298,7 +298,8 @@ redirect_from:
 
 <div class="pubs-list">
 {% comment %}
-  Featured publications: render date-desc, but any pub with
+  Featured publications: pubs with an `order:` number come first in
+  ascending order; the rest render date-desc, but any pub with
   `pin_to_end: true` in its front matter is moved to the bottom of the
   list regardless of date. Within the pinned group we sort by date
   ASCENDING, so the oldest pinned paper sits higher and the newest
@@ -306,9 +307,10 @@ redirect_from:
   older-legacy-work section layered beneath the current work.
 {% endcomment %}
 {% assign all_featured = site.publications | where: "featured", true %}
-{% assign main_pubs = all_featured | where_exp: "pub", "pub.pin_to_end != true" | sort: "date" | reverse %}
+{% assign ordered_pubs = all_featured | where_exp: "pub", "pub.order" | sort: "order" %}
+{% assign main_pubs = all_featured | where_exp: "pub", "pub.order == nil and pub.pin_to_end != true" | sort: "date" | reverse %}
 {% assign pinned_pubs = all_featured | where: "pin_to_end", true | sort: "date" %}
-{% assign featured_pubs = main_pubs | concat: pinned_pubs %}
+{% assign featured_pubs = ordered_pubs | concat: main_pubs | concat: pinned_pubs %}
 {% if featured_pubs.size > 0 %}
   {% for pub in featured_pubs %}
     {% if pub.paperurl and pub.paperurl != "" %}
@@ -332,7 +334,7 @@ redirect_from:
     {% if pub.paperurl and pub.paperurl != "" %}
     <a class="pub-action pub-action--journal" href="{{ pub.paperurl }}" rel="noopener">{{ journal_label }}</a>
     {% else %}
-    <span class="pub-action pub-action--journal pub-action--disabled" aria-disabled="true" title="Not yet published">Submitted: {{ journal_label }}</span>
+    <span class="pub-action pub-action--journal pub-action--disabled" aria-disabled="true" title="Not yet published">{{ pub.status | default: "Submitted" }}: {{ journal_label }}</span>
     {% endif %}
     {% if pub.blogurl and pub.blogurl != "" %}<a class="pub-action" href="{{ pub.blogurl }}" rel="noopener">Blog</a>{% endif %}
     {% if pub.arxivurl and pub.arxivurl != "" %}<a class="pub-action" href="{{ pub.arxivurl }}" rel="noopener">arXiv</a>{% endif %}

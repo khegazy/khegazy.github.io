@@ -3,6 +3,7 @@ title: "Foundation Models for Discovery and Exploration in Chemical Space"
 collection: publications
 permalink: /publication/2025-10-22-foundation-models-chemical-space
 featured: true
+order: 6
 thumbnail: /images/publications/foundation-chem.png
 excerpt: "A foundation-model approach to discovery and exploration in chemical space — unified molecular representations that generalize across diverse downstream tasks in chemistry and materials discovery."
 date: 2025-10-22

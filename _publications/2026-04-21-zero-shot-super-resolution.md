@@ -3,6 +3,7 @@ title: "The False Promise of Zero-Shot Super-Resolution in Machine-Learned Opera
 collection: publications
 permalink: /publication/2026-04-21-zero-shot-super-resolution
 featured: true
+order: 5
 thumbnail: /images/publications/zero-shot-sr.png
 excerpt: "Machine-learned operators cannot actually do zero-shot super-resolution — they're brittle and susceptible to aliasing off the training grid. A simple, data-driven multi-resolution training protocol restores accurate cross-resolution inference."
 date: 2026-04-21

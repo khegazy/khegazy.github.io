@@ -3,6 +3,7 @@ title: "Recency Biased Causal Attention for Time-series Forecasting"
 collection: publications
 permalink: /publication/2026-05-01-powerformer
 featured: true
+order: 3
 thumbnail: /images/publications/powerformer.png
 excerpt: "Introduces a recency-biased causal attention mechanism that reweights Transformer attention with a smooth heavy-tailed decay — strengthens temporally local dependencies and achieves competitive or superior performance on time-series forecasting benchmarks."
 date: 2026-05-01
